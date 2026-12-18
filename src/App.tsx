@@ -8,7 +8,7 @@ import { Footer } from './components/Footer';
 
 export function App() {
   return (
-    <div className="min-h-screen bg-[#07050F] text-[#F5F3FF]">
+    <div className="min-h-screen overflow-x-hidden bg-[#07050F] text-[#F5F3FF]">
       <Navbar />
       <main>
         <HeroSection />

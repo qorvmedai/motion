@@ -3,26 +3,26 @@ import { curriculumModules, anonymousCapabilities } from '../data/masterclassDat
 
 export function CurriculumSection() {
   return (
-    <section id="curriculum" className="border-b border-white/10 bg-[#07050F] py-16 sm:py-24">
+    <section id="curriculum" className="border-b border-white/10 bg-[#07050F] py-12 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-xs font-semibold tracking-[0.2em] text-[#A8FF00] uppercase">
             The Programme
           </p>
-          <h2 className="mt-3 font-display text-3xl font-bold text-white sm:text-4xl">
+          <h2 className="mt-2.5 font-display text-2xl font-bold text-white sm:mt-3 sm:text-4xl">
             What This Programme Teaches
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-zinc-400">
+          <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:mt-4 sm:text-base">
             A structured, four-phase roadmap designed to take you from complete beginner to
             delivering commercial-grade motion videos with confidence.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-6 md:grid-cols-2">
           {curriculumModules.map((mod) => (
             <article
               key={mod.phase}
-              className="glass-panel flex flex-col justify-between rounded-2xl p-6 sm:p-7 transition-colors hover:border-[#A8FF00]/35"
+              className="glass-panel flex min-w-0 flex-col justify-between rounded-2xl p-5 transition-colors hover:border-[#A8FF00]/35 sm:p-7"
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -30,11 +30,13 @@ export function CurriculumSection() {
                     {mod.phase}
                   </span>
                 </div>
-                <h3 className="mt-4 font-display text-xl font-bold text-white">{mod.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-zinc-300">{mod.summary}</p>
+                <h3 className="mt-3.5 font-display text-lg font-bold text-white sm:mt-4 sm:text-xl">
+                  {mod.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-300">{mod.summary}</p>
               </div>
 
-              <ul className="mt-5 space-y-2.5 border-t border-white/10 pt-5">
+              <ul className="mt-4 space-y-2 border-t border-white/10 pt-4 sm:mt-5 sm:space-y-2.5 sm:pt-5">
                 {mod.topics.map((topic) => (
                   <li key={topic} className="flex items-start gap-2.5 text-sm text-zinc-300">
                     <CheckCircle2
@@ -49,15 +51,15 @@ export function CurriculumSection() {
           ))}
         </div>
 
-        {/* Anonymous Commercial Deliverables Showcase (strictly client-confidential) */}
-        <div className="mt-12 rounded-2xl border border-white/10 bg-[#0D091A] p-6 sm:p-8">
+        {/* Anonymous Commercial Deliverables Showcase */}
+        <div className="mt-8 rounded-2xl border border-white/10 bg-[#0D091A] p-5 sm:mt-12 sm:p-8">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider text-[#A8FF00] uppercase">
                 <ShieldCheck className="h-4 w-4" aria-hidden="true" />
                 Confidentiality-First Training Examples
               </div>
-              <h3 className="mt-1.5 font-display text-xl font-bold text-white">
+              <h3 className="mt-1.5 font-display text-lg font-bold text-white sm:text-xl">
                 Types of Deliverables You Will Master
               </h3>
             </div>
@@ -68,11 +70,11 @@ export function CurriculumSection() {
             </p>
           </div>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
+          <div className="mt-5 grid gap-3.5 sm:mt-6 sm:gap-4 md:grid-cols-3">
             {anonymousCapabilities.map((item) => (
               <div
                 key={item.category}
-                className="rounded-xl border border-white/10 bg-white/[0.03] p-4"
+                className="min-w-0 rounded-xl border border-white/10 bg-white/[0.03] p-4"
               >
                 <p className="font-display text-base font-semibold text-white">{item.category}</p>
                 <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">{item.description}</p>

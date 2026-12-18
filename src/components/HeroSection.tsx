@@ -1,33 +1,32 @@
-import { ArrowRight, Play, Sparkles, Layers, Film } from 'lucide-react';
+import { ArrowRight, Play, Layers, Film } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 
 export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-white/10 bg-[#07050F] bg-studio-grid pt-12 pb-16 sm:pt-16 sm:pb-24"
+      className="relative overflow-hidden border-b border-white/10 bg-[#07050F] bg-studio-grid pt-8 pb-12 sm:pt-16 sm:pb-24"
     >
       {/* Cinematic ambient radial glows */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-36 left-1/2 h-[480px] w-[760px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[130px]"
+        className="pointer-events-none absolute -top-36 left-1/2 h-[420px] w-[680px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[130px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/3 right-0 h-[320px] w-[320px] rounded-full bg-[#A8FF00]/12 blur-[120px]"
+        className="pointer-events-none absolute top-1/3 right-0 h-[280px] w-[280px] rounded-full bg-[#A8FF00]/12 blur-[120px]"
       />
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         {/* Centered Header Copy */}
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#A8FF00]/30 bg-[#A8FF00]/10 px-4 py-1.5 text-xs font-semibold tracking-[0.2em] text-[#A8FF00] uppercase">
-            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-            {siteConfig.brand.collabLabel} • {siteConfig.brand.programName}
-          </div>
+          <p className="font-mono text-xs font-semibold tracking-[0.28em] text-[#A8FF00] uppercase">
+            {siteConfig.brand.programName}
+          </p>
 
-          <h1 className="font-display text-4xl font-bold tracking-tight text-white sm:text-6xl lg:text-[4.25rem] lg:leading-[1.05]">
+          <h1 className="mt-3 font-display text-[2.25rem] leading-[1.08] font-bold tracking-tight text-white sm:mt-4 sm:text-6xl lg:text-[4.25rem] lg:leading-[1.05]">
             Turn your creativity{' '}
-            <span className="inline-flex items-center gap-2.5 align-middle">
+            <span className="inline-flex items-center gap-2.5 align-baseline sm:align-middle">
               <span
                 aria-hidden="true"
                 className="hidden sm:inline-flex flex-col gap-1 rounded-lg border border-white/15 bg-white/5 p-1.5"
@@ -42,24 +41,24 @@ export function HeroSection() {
             </span>
           </h1>
 
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-zinc-300 sm:mt-5 sm:text-lg">
             A professional motion design training programme built for creators and beginners. Learn
-            to direct, animate, and deliver stunning AI-powered motion videos—even if you are
+            to direct, animate, and deliver stunning AI-powered motion videos, even if you are
             starting completely from scratch.
           </p>
 
           {/* Primary & Secondary CTAs */}
-          <div className="mt-8 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
+          <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:mt-8 sm:flex-row sm:gap-3.5">
             <a
               href="#enrol"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#A8FF00] px-7 py-3.5 text-base font-bold text-[#07050F] shadow-[0_0_32px_rgba(168,255,0,0.32)] transition-all hover:scale-[1.02] hover:bg-[#b8ff2e] sm:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A8FF00]"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#A8FF00] px-6 py-3.5 text-sm font-bold text-[#07050F] shadow-[0_0_28px_rgba(168,255,0,0.3)] transition-all hover:scale-[1.02] hover:bg-[#b8ff2e] sm:w-auto sm:px-7 sm:text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A8FF00]"
             >
-              Enrol Now — {siteConfig.pricing.currentOffer}
+              Enrol Now for {siteConfig.pricing.currentOffer}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
               href="#curriculum"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-7 py-3.5 text-base font-semibold text-white transition-colors hover:border-[#7C3AED]/60 hover:bg-white/10 sm:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#7C3AED]/60 hover:bg-white/10 sm:w-auto sm:px-7 sm:text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <Play className="h-4 w-4 text-[#A8FF00]" aria-hidden="true" />
               See What You&apos;ll Learn
@@ -67,27 +66,29 @@ export function HeroSection() {
           </div>
 
           <p className="mt-4 font-mono text-xs text-zinc-400">
-            Founding Cohort Offer: <span className="text-[#A8FF00] font-semibold">{siteConfig.pricing.currentOffer}</span>{' '}
-            <span className="text-zinc-500 line-through">{siteConfig.pricing.regularPrice}</span> • Beginner-Friendly • Direct Mentorship
+            Founding Offer:{' '}
+            <span className="font-semibold text-[#A8FF00]">{siteConfig.pricing.currentOffer}</span>{' '}
+            <span className="text-zinc-500 line-through">{siteConfig.pricing.regularPrice}</span>{' '}
+            <span className="mx-1 text-zinc-600">|</span> Beginner-Friendly
           </p>
         </div>
 
-        {/* Striking Visual Composition inspired by the flyer */}
-        <div className="relative mx-auto mt-12 max-w-5xl">
-          <div className="glass-panel relative overflow-hidden rounded-3xl p-2 sm:p-3 shadow-[0_30px_100px_-20px_rgba(124,58,237,0.45)]">
-            <div className="relative overflow-hidden rounded-2xl bg-[#05030B]">
+        {/* Visual Composition */}
+        <div className="relative mx-auto mt-8 max-w-5xl sm:mt-12">
+          <div className="glass-panel relative overflow-hidden rounded-2xl p-1.5 sm:rounded-3xl sm:p-3 shadow-[0_24px_80px_-20px_rgba(124,58,237,0.45)]">
+            <div className="relative overflow-hidden rounded-xl bg-[#05030B] sm:rounded-2xl">
               <img
                 src="/hero-visual.jpg"
                 alt="Futuristic 3D motion design studio featuring a cybernetic creator at a workstation with holographic editing timelines and neon lighting"
-                className="aspect-[16/10] w-full object-cover object-center sm:aspect-[16/9]"
+                className="aspect-[4/3] w-full object-cover object-center sm:aspect-[16/9]"
                 loading="eager"
                 decoding="async"
               />
 
-              {/* Subtle vignette for readable floating HUD overlays */}
+              {/* Subtle vignette */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07050F] via-transparent to-[#07050F]/35"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07050F] via-transparent to-[#07050F]/30"
               />
 
               {/* Floating Top-Left Studio Badge */}
@@ -117,28 +118,30 @@ export function HeroSection() {
               </div>
 
               {/* Bottom Editing Timeline Bar Overlay */}
-              <div className="absolute right-3 bottom-3 left-3 rounded-xl border border-white/15 bg-[#0A0714]/90 p-3 backdrop-blur-md sm:right-5 sm:bottom-5 sm:left-5 sm:p-4">
-                <div className="flex items-center justify-between gap-4">
-                  <div className="flex items-center gap-2">
-                    <span className="h-2.5 w-2.5 rounded-full bg-[#A8FF00]" />
-                    <span className="font-mono text-[11px] font-medium text-zinc-200 sm:text-xs">
+              <div className="absolute right-2.5 bottom-2.5 left-2.5 rounded-xl border border-white/15 bg-[#0A0714]/90 p-2.5 backdrop-blur-md sm:right-5 sm:bottom-5 sm:left-5 sm:p-4">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex min-w-0 items-center gap-2">
+                    <span className="h-2 w-2 shrink-0 rounded-full bg-[#A8FF00]" />
+                    <span className="truncate font-mono text-[10px] font-medium text-zinc-200 sm:text-xs">
                       MASTERCLASS_TIMELINE.PRPROJ
                     </span>
                   </div>
-                  <span className="font-mono text-[11px] text-[#A8FF00]">00:00:24:12</span>
+                  <span className="shrink-0 font-mono text-[10px] text-[#A8FF00] sm:text-[11px]">
+                    00:00:24:12
+                  </span>
                 </div>
 
                 {/* Stylized Multi-Track Timeline */}
-                <div className="mt-2.5 space-y-1.5" aria-hidden="true">
+                <div className="mt-2 space-y-1.5" aria-hidden="true">
                   <div className="flex items-center gap-1.5">
-                    <div className="h-2 w-1/4 rounded-full bg-[#7C3AED]/80" />
-                    <div className="h-2 w-2/5 rounded-full bg-[#A8FF00]/85" />
-                    <div className="h-2 w-1/3 rounded-full bg-[#7C3AED]/50" />
+                    <div className="h-1.5 w-1/4 rounded-full bg-[#7C3AED]/80 sm:h-2" />
+                    <div className="h-1.5 w-2/5 rounded-full bg-[#A8FF00]/85 sm:h-2" />
+                    <div className="h-1.5 w-1/3 rounded-full bg-[#7C3AED]/50 sm:h-2" />
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <div className="h-2 w-1/6 rounded-full bg-white/15" />
-                    <div className="h-2 w-1/2 rounded-full bg-[#38BDF8]/65" />
-                    <div className="h-2 w-1/4 rounded-full bg-[#FF5A1F]/70" />
+                    <div className="h-1.5 w-1/6 rounded-full bg-white/15 sm:h-2" />
+                    <div className="h-1.5 w-1/2 rounded-full bg-[#38BDF8]/65 sm:h-2" />
+                    <div className="h-1.5 w-1/4 rounded-full bg-[#FF5A1F]/70 sm:h-2" />
                   </div>
                 </div>
               </div>

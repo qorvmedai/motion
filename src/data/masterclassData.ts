@@ -20,7 +20,7 @@ export const whyBeginnersStruggle = [
   {
     title: 'Tool Overwhelm Without Direction',
     detail:
-      'Jumping between disconnected tutorials leaves beginners knowing buttons—not how to direct a cohesive motion piece from concept to export.',
+      'Jumping between disconnected tutorials leaves beginners knowing buttons, not how to direct a cohesive motion piece from concept to export.',
   },
   {
     title: 'Weak Pacing, Lighting & Polish',
@@ -127,7 +127,7 @@ export const offerCards: OfferCard[] = [
     number: '04',
     title: 'Professional Portfolio Development',
     description:
-      'Graduate with a structured, client-ready portfolio that showcases your motion design capability clearly—without relying on guesswork.',
+      'Graduate with a structured, client-ready portfolio that showcases your motion design capability clearly without relying on guesswork.',
     highlights: [
       'Curated presentation of your best motion pieces',
       'Built to convert inbound brand & agency leads',
@@ -154,7 +154,7 @@ export const anonymousCapabilities = [
   {
     category: 'Product Launch Teasers',
     description:
-      'High-impact 15–30 second kinetic typography and 3D-inspired reveal reels built for digital brands.',
+      'High-impact 15 to 30 second kinetic typography and 3D-inspired reveal reels built for digital brands.',
   },
   {
     category: 'Social Ad Creatives',
