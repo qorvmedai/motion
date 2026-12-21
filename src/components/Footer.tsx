@@ -24,6 +24,9 @@ export function Footer() {
             <a href="#curriculum" className="hover:text-[#A8FF00]">
               Curriculum
             </a>
+            <a href="#demos" className="hover:text-[#A8FF00]">
+              Demos
+            </a>
             <a href="#benefits" className="hover:text-[#A8FF00]">
               Benefits
             </a>

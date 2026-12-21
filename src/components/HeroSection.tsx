@@ -66,7 +66,7 @@ export function HeroSection() {
           </div>
 
           <p className="mt-4 font-mono text-xs text-zinc-400">
-            Founding Offer:{' '}
+            25 Spots at 5% Fee:{' '}
             <span className="font-semibold text-[#A8FF00]">{siteConfig.pricing.currentOffer}</span>{' '}
             <span className="text-zinc-500 line-through">{siteConfig.pricing.regularPrice}</span>{' '}
             <span className="mx-1 text-zinc-600">|</span> Beginner-Friendly

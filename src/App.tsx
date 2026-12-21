@@ -2,6 +2,7 @@ import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { MotionLandscapeSection } from './components/MotionLandscapeSection';
 import { CurriculumSection } from './components/CurriculumSection';
+import { ProjectsDemoSection } from './components/ProjectsDemoSection';
 import { OfferSection } from './components/OfferSection';
 import { PricingAndEnrolSection } from './components/PricingAndEnrolSection';
 import { Footer } from './components/Footer';
@@ -14,6 +15,7 @@ export function App() {
         <HeroSection />
         <MotionLandscapeSection />
         <CurriculumSection />
+        <ProjectsDemoSection />
         <OfferSection />
         <PricingAndEnrolSection />
       </main>

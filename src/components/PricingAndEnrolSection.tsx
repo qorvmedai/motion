@@ -52,8 +52,8 @@ export function PricingAndEnrolSection() {
             Start Your Motion Design Journey
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:mt-4 sm:text-base">
-            Lock in the current founding cohort offer and complete your enrolment in two clear
-            steps.
+            Instead of paying {siteConfig.pricing.regularPrice}, 25 people get full access to the
+            mentorship for just 5% of the actual fee.
           </p>
         </div>
 
@@ -84,9 +84,19 @@ export function PricingAndEnrolSection() {
               </div>
 
               <p className="mt-3.5 text-sm leading-relaxed text-zinc-300 sm:mt-4">
-                Full access to the {siteConfig.brand.collabLabel} Motion Masterclass curriculum,
-                mentee community, and eligible founding-member bonuses.
+                Full access to the {siteConfig.brand.collabLabel} Motion Masterclass mentorship,
+                curriculum, community, and eligible founding-member bonuses.
               </p>
+
+              <div className="mt-5 rounded-2xl border border-[#7C3AED]/35 bg-[#7C3AED]/10 p-4">
+                <p className="font-mono text-[11px] font-semibold tracking-wider text-[#d8b4fe] uppercase">
+                  Why ₦10,550 Instead of ₦215,000?
+                </p>
+                <p className="mt-1.5 text-xs leading-relaxed text-zinc-200 sm:text-sm">
+                  I want to give 25 people the opportunity to see what is possible. Test it for
+                  yourself and see that money was never really the problem.
+                </p>
+              </div>
 
               <div className="mt-6 border-t border-white/10 pt-5 sm:mt-7 sm:pt-6">
                 <p className="font-mono text-xs font-semibold tracking-wider text-zinc-400 uppercase">

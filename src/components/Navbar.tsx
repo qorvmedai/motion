@@ -5,6 +5,7 @@ import { siteConfig } from '../config/siteConfig';
 const navLinks = [
   { label: 'Why Motion', href: '#why-motion' },
   { label: 'Curriculum', href: '#curriculum' },
+  { label: 'Demos', href: '#demos' },
   { label: 'Benefits', href: '#benefits' },
   { label: 'Pricing', href: '#pricing' },
   { label: 'Enrol', href: '#enrol' },
